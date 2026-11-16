@@ -89,11 +89,11 @@ h1 {
 }
 
 .upload-box.drag-active {
-  border-color: #170dcb;
-  background: #eef2ff;
+  border-color: #1109ac;
+  background: #ebeef9;
 }
 .status {
   margin-top: 15px;
-  color: #1a1818;
+  color: #0f0e0e;
   word-break: break-all;
 }
