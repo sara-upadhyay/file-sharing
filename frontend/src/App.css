@@ -84,7 +84,7 @@ h1 {
 }
 
 .upload-button:disabled {
-  background: #a4a9b3;
+  background: #9a9ca1;
   cursor: not-allowed;
 }
 
@@ -94,6 +94,6 @@ h1 {
 }
 .status {
   margin-top: 15px;
-  color: #0a0a0a;
+  color: #0f0e0e;
   word-break: break-all;
 }
