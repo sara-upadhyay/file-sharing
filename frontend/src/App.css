@@ -90,10 +90,10 @@ h1 {
 
 .upload-box.drag-active {
   border-color: #120b90;
-  background: #edeff7;
+  background: #eaecf3;
 }
 .status {
   margin-top: 15px;
-  color: #0f0e0e;
+  color: #141313;
   word-break: break-all;
 }
